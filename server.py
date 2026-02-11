@@ -118,5 +118,9 @@ def calculate_percentage(value: float, percentage: float) -> float:
     """Calculate a percentage of a value."""
     return (value * percentage) / 100
 
+def main():
+    """Main entry point for the MCP server."""
+    mcp.run()
+
 if __name__ == "__main__":
-    mcp.run() 
+    main()
